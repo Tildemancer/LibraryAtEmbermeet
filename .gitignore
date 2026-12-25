@@ -1,0 +1,5 @@
+# Records and local rules stay on your computer; only the blank templates are published.
+/villagers/*
+!/villagers/template/
+/local-rules/*
+!/local-rules/template.md
