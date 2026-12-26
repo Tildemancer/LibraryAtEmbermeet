@@ -12,8 +12,8 @@ Go from top to bottom. When a line fails, take the next one at once.
 | 4 | Ripe fields of your own village | no | sickle for wheat | `PLAY break ripe carrot x5 replant` | carrot 7, potato 10, baked 23 | nothing is ripe: 5 |
 | 5 | Fish | yes, where the water is open | fishing rod | see "Fishing" | raw 30, roast 70 | `no fish left`: other water, or 6 |
 | 6 | People | yes | | `PLAY say Could you spare one meal? I'll work for it. What can I do?` | | nobody has one: 7 |
-| 7 | Wild plants: berries, wild carrot, wild potato, wild beet | [not known] | | `READ find food`, then `PLAY break wild carrot`. Berries only from a `ripe` bush | 3 plants of 7 to 10, berries 20 | none in sight: 8 |
-| 8 | Grown sheep or chickens that are in no pen | yes | a weapon | `PLAY use attack on sheep`, then `PLAY take all sheep meat`. Roast it | roast sheep 47, 1 to 2 from each | none, or no weapon: 9 |
+| 7 | Wild plants: berries, wild carrot, wild potato, wild beet | wild carrot, potato and beet: yes [player]. Berries: not known | | `READ find food`, then `PLAY break wild carrot`. Berries only from a `ripe` bush | 3 plants of 7 to 10, berries 20 | none in sight: 8 |
+| 8 | Grown sheep or chickens that are in no pen | yes | nothing; a weapon is faster | `PLAY use hunt on sheep`: kills it and takes the meat. In a herd you want to keep: `PLAY use attack on sheep`, then `PLAY take all sheep meat`. Roast it | roast sheep 47, 1 to 2 from each | none: 9 |
 | 9 | Roots under turf, outside the village | yes | nothing; a shovel is faster | `PLAY break turf x10`, again and again | raw 20. 2 roots roasted: 99 | see "Roots" |
 
 - `READ find food` shows what is in sight, and barrels you looked into. If you are in a house, go out first.
