@@ -42,6 +42,7 @@ Bows reach 16 blocks and use one arrow a shot. Swords hit most often, maces hard
 
 ## Armour [tooltip]
 The number is the armour of each piece. More is better. The iron breastplate has 327: 69 % less damage.
+Armour never cuts a hit by more than 80 %. A full iron set reaches that. [seen by the player]
 | Set | Combat | Head | Chest | Legs | Feet | Hands |
 |---|---|---|---|---|---|---|
 | rawhide | 1-3 | 0 | 5 | 7 | 0 | 3 |
