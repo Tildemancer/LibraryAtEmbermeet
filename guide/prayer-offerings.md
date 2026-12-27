@@ -22,8 +22,8 @@ Keep everything else, and in any case:
 - the tool in use and its one spare.
 
 How:
-1. Go to the altar, 2 blocks away or nearer. [seen at 2 blocks; farther is not tried]
-2. `PLAY offer 1 straw`. Write the number and the thing. You can add words at the end: `PLAY offer 5 straw For you, with thanks` [words not tried]. Buckets must be empty.
+1. Go to the altar, 2 blocks away or nearer. If you are too far, the reply is `no altar is in reach`. [seen]
+2. `PLAY offer 1 straw`. Write the number and the thing. You can add words at the end: `PLAY offer 5 straw For you, with thanks` [command list]. Buckets must be empty.
 3. `you offered 1 straw; it is gone, and your god has N power` means it worked. N is all the power they have, not what this gift brought.
 4. If it is refused, put the things in the chest beside the altar, and write the chest in `stores.md`. When it is quite full, tell your god once. They offer it.
 `use offer` and `store … in altar` don't work. [seen]

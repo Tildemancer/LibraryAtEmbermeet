@@ -12,7 +12,7 @@ Your village's fields are in `local-rules/VILLAGE.md`. Sow each plant only in it
 2. Go to the field and check that water is near. See "Water".
 3. `PLAY break ripe wheat x5 replant` cuts 5 plants and sows them again. Put in your own number. Always write `ripe`, because an unripe plant gives nothing and is gone.
    Beetroot refuses `replant`. Leave that word out, and sow again: `PLAY use sow beetroot seeds on west 1 down 1 to west 3 down 1`. [seen]
-   Or `PLAY use harvest`, without a target. It walks to the ripe plants around you, cuts them and sows them again, leaves the unripe ones, and takes fallen apples and tall grass too. Keep the seed in your bag. It reaches 8 blocks each way, as a square, from where you stand when you send it. [seen with potatoes on level ground; other crops, and how far up and down, are not tried]
+   Or `PLAY use harvest`, without a target. It walks to the ripe plants around you, cuts them and sows them again, leaves the unripe ones, and takes fallen apples and tall grass too. Keep the seed in your bag. It reaches 8 blocks each way, as a square, from where you stand when you send it. [seen with potatoes on level ground]
 4. Look for empty field cells with `READ look grid`, and sow them: `PLAY use sow wheat seeds on west 1 down 1 to west 3 down 1`.
    WRONG: `use wheat seeds on …`. That means feeding an animal.
 5. Keep seed for the whole field. Eat or give away the rest.

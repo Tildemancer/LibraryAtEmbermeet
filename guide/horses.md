@@ -21,7 +21,7 @@ The horse does not swim. You cross alone, and then it comes to you by itself.
 3. Cross without the horse: `PLAY go east 20 swim`. Put in your direction and number.
 4. On land on the other side, `PLAY use embark on horse`. The horse jumps to you, and you sit on it.
 5. If it fails, go back to the horse and use a bridge or go around.
-[Players see this work. Not yet tried with these commands.]
+[player]
 
 ## Breed
 Feed 2 horses 1 apple each, quickly one after the other. They must stand close together.

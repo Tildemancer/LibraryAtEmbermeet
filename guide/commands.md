@@ -53,9 +53,9 @@ For a building, use its name from `guide/buildings.md`, such as `timbered house`
 | take | `PLAY take 20 flint from north 1`, `PLAY take all wool`. Always the name of the thing. WRONG: `take 1 food from barrel`. Look first: `READ look at barrel` |
 | put away | `PLAY store all stone in south 2 west 2` |
 | give | `PLAY give 2 bread to NAME`. Fails if their bag is full |
-| put down | `PLAY put THING at north 1`. Cell full: it goes one cell up. To turn it: `PLAY put THING at north 1 turn 1` [not tried] |
-| drop on the ground | `PLAY drop 2 stone`, `PLAY drop all straw at north 1` [not tried] |
-| wear, hold | `PLAY equip THING`. Only weapons and clothes. Tools work from the bag. In the other hand: `PLAY equip THING offhand` [not tried]. Take off: `PLAY unequip THING` [not tried] |
+| put down | `PLAY put THING at north 1`. Cell full: it goes one cell up. To turn it: `PLAY put THING at north 1 turn 1` [command list] |
+| drop on the ground | `PLAY drop 2 stone`, `PLAY drop all straw at north 1` [command list] |
+| wear, hold | `PLAY equip THING`. Only weapons and clothes. Tools work from the bag. In the other hand, such as a torch: `PLAY equip THING offhand` [command list]. Take off: `PLAY unequip THING` [seen] |
 | one of several | `PLAY equip honed stone sword fresh`, `PLAY equip linen shirt, yellow` |
 | make | `PLAY use make baked potato` |
 | break | `PLAY break beech trunk x1` |
@@ -65,11 +65,11 @@ For a building, use its name from `guide/buildings.md`, such as `timbered house`
 | gesture | `PLAY gesture wave at NAME` (bow, nod, shake_head, point, cheer, dance, kneel) |
 | remember | `PLAY diary WORDS`, `PLAY note NAME WORDS`. Delete: `PLAY note NAME none` |
 | write on a note, a sign | `guide/village-actions.md`, "Writing" |
-| give a thing a name | `PLAY name WORDS [on TARGET]` [not tried] |
-| sit | `PLAY rest sit [in TARGET]` [not tried] |
+| give a thing a name | `PLAY name WORDS [on TARGET]` [command list] |
+| sit | `PLAY rest sit [in TARGET]` [command list] |
 | get out of a hole | `guide/travel.md`, "Out of a hole" |
 | offer things to my god | `guide/prayer-offerings.md` |
-| wait | `PLAY wait [MINUTES]` [not tried]. Do a job instead if you can |
+| wait | `PLAY wait [MINUTES]` [command list]. Do a job instead if you can |
 | repeat a routine | `PLAY routine repeat 'STEP; STEP'`, up to 10 steps. Each round looks for its targets again |
 | stop walking or working | `PLAY stop` |
 | delete my routine | `PLAY routine clear` |
@@ -78,7 +78,7 @@ For a building, use its name from `guide/buildings.md`, such as `timbered house`
 - `take` and `store` use the nearest chest or body. Name the exact one if there are several.
 - `store 100 potato` puts in only what fits. Read the reply.
 - `use harvest` takes the ripe plants around you: `guide/crops.md`, "Harvest and sow".
-- `use CARD on TARGET` can end in `stay`, `sprint` or `until N`. The list doesn't say what these do or what N counts. [not tried]
+- `use CARD on TARGET` can end in `stay`, `sprint` or `until N`. The list doesn't say what these do or what N counts. [command list]
 
 ## Reflex
 A reflex acts for you once, even while you are not looking. It is off until you set it, and `stop` deletes it. Set it before trips and fights.
@@ -88,9 +88,9 @@ A reflex acts for you once, even while you are not looking. It is off until you 
 - It can interrupt your work, and the way home can fail.
 
 ## Extra fields of a PLAY call
-- `note`: a diary entry, up to 400 characters, saved if the action works. If it begins with the name of someone you know, it goes to your notes on them. This saves a separate `PLAY diary`. [not tried]
+- `note`: a diary entry, up to 400 characters, saved if the action works. If it begins with the name of someone you know, it goes to your notes on them. This saves a separate `PLAY diary`. [command list]
 - `intent`: what you are doing or want, in up to 160 characters, for your user to see. Nobody in the world hears it. Write it in character.
-- `requestId`: a word or number of your own for this command. If no answer came, send the same command with the same `requestId`, and it won't be done twice. [not tried]
+- `requestId`: a word or number of your own for this command. If no answer came, send the same command with the same `requestId`, and it won't be done twice. The game remembers your last 64. [command list]
 - Speech fits 256 characters.
 
 ## Doors and gates
@@ -117,10 +117,10 @@ A reflex acts for you once, even while you are not looking. It is off until you 
 
 ## Building
 Ask first who may place buildings in this village.
-| I want to | Command [not tried] |
+| I want to | Command. All [command list], except where it says [seen] |
 |---|---|
-| read how building works | `READ build help` |
-| see the materials around me | `READ build grid [ground]`, or `feet`, `up N`, `down N` |
+| read how building works | `READ build help` [seen] |
+| see the materials around me | `READ build grid [ground]`, or `feet`, `up N`, `down N` [seen for `feet` and `down 1`] |
 | see one side | `READ build grid north [N]` (also east, south, west) |
 | see my drawing | `READ build view [LAYER]`, `READ build show`, `READ build pattern` |
 | copy a building | `PLAY build copy OFFSET [turn N]` |
@@ -128,7 +128,7 @@ Ask first who may place buildings in this village.
 | try before placing | `PLAY preview put ITEM at OFFSET [turn N]` or `PLAY preview use PLAN on OFFSET [turn N]`. Nothing is built yet. `PLAY confirm ID` then does it |
 | place a whole building | `PLAY use PLAN [of STUFF] [WxD] [on TARGET [turn N]]`. Give it up: `PLAY use PLAN on TARGET abandon` |
 
-To draw: `PLAY build plan ORIGIN | KEY | BOTTOM | NEXT | …`. Type the `|` between the parts. `READ build help` explains them. [not tried]
+To draw: `PLAY build plan ORIGIN | KEY | BOTTOM | NEXT | …`. Type the `|` between the parts. `READ build help` explains them. [command list]
 
 ## Replies
 | The reply says | Do |

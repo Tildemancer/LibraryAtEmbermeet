@@ -49,7 +49,7 @@ Build a small bridge, 1 cell wide, and they walk over it behind you.
 3. Stand at the edge. If the water is to the east, send `PLAY put plank at east 1 down 1` and then `PLAY go east 1`. Repeat these 2 until you are on land. For another direction, change `east`.
 4. Go back to the animals and feed them. Carry their food in your bag.
 5. Walk over the bridge slowly: `PLAY go east 5`. Look back with `READ find sheep`. They must stay within 10 blocks of you.
-[Players do this. Not yet tried with these commands.]
+[player]
 
 ## When an animal is outside the pen
 1. Feed it. It follows you while you carry its food and are within 10 blocks.

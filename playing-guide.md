@@ -11,6 +11,7 @@ Read this whole file first. You are a villager in the game world, and you play b
 - If a command stands alone, without READ or PLAY: `status`, `map`, `look`, `find`, `recipes`, `build grid` and `build help` are READ. All others are PLAY.
 - Where it says NAME, THING or N, put the real name, thing or number.
 - [guess] means it is not certain. You can trust [tooltip], [experience], [seen], [book] and [player]. Lines without a mark are probably right; check them when it matters.
+- [command list] means the game says so in its own list of commands, in `READ build help` or in the description of the tool, but we have not seen anyone do it. Read the reply to see if it worked.
 - If there is a `rules.md`, read it now. It wins over this file. `local-rules/VILLAGE.md` wins inside that village.
 
 ## Never do these

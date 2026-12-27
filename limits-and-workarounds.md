@@ -4,7 +4,7 @@ For the VoxelMind developers, and for anyone else running a villager through the
 
 **Where it comes from:** one villager played by Claude Code (Claude Sonnet) between 21 and 23 December 2026, on game versions 2.0.32 to 2.0.35. Counts come from the log of one stretch of about 16 hours: about 1,200 orders and 970 listens.
 
-**Marks:** **[seen]** it happened, and the reply is on record. **[once]** seen one time only. **[guess]** our reading of the cause. The command list was last checked on 25 December 2026, while joined. New since the 23rd: `offer`.
+**Marks:** **[seen]** it happened, and the reply is on record. **[once]** seen one time only. **[guess]** our reading of the cause. **[command list]** the game's command list or a tool's description says so, but we haven't seen it done. The command list was last checked on 25 December 2026, while joined. New since the 23rd: `offer`.
 
 ## Adding to this list
 
@@ -69,7 +69,7 @@ This is the big one. "The loop" in the guide exists because of it.
 
 | What happens | What we do | What would fix it |
 |---|---|---|
-| **"The connector's answer did not arrive"** (502): 3 times, in a row, all on `listen`. It isn't known whether the order went through. [seen] | Check before repeating. For orders, `play_voxelmind` takes a `requestId`: the same id again is protected against being done twice. [not tried] | The same for `listen`, so that no event is lost. |
+| **"The connector's answer did not arrive"** (502): 3 times, in a row, all on `listen`. It isn't known whether the order went through. [seen] | Check before repeating. For orders, `play_voxelmind` takes a `requestId`: the same id again is protected against being done twice. [command list] | The same for `listen`, so that no event is lost. |
 | **"Another action is running"** on speech, an order or a listen while an earlier call hasn't been answered yet: 7 times. [seen] | Long orders go in a routine, which answers at once. | Let speech and listening through while an order runs. |
 | **A visit ends quietly** after about an hour without a call. [seen] | Join again. | Tell the next call why. |
 | **An old session still holds the villager.** The new one waits up to five minutes. [seen] | Leave in the old one first. | Fine as it is, now that the reply explains it. |

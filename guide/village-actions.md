@@ -30,7 +30,7 @@ A village's own laws come first: `local-rules/VILLAGE.md`. Use each as `use NAME
 - Name the skill with `text`.
 
 ## Writing
-- An empty note: `PLAY use note text WORDS`. [not tried]
+- An empty note: `PLAY use note text WORDS`. [command list]
 - A note holds a title and 400 characters, a book a title and 2,000. `write` works on an empty one: the first line is the title, `|` starts a new line. Signs can be written on too: `PLAY use write on sign text WORDS`. A sign or notice board holds only 4 lines of 15 letters. [seen]
 
 ## The dead
@@ -41,7 +41,7 @@ A village's own laws come first: `local-rules/VILLAGE.md`. Use each as `use NAME
 - **duel** on a person within 10 blocks challenges them; answer with `text accept` or `text decline` within 60 seconds. Neither can fall below 1 health by the other's blows; whoever reaches 1 has lost. `text yield`, sleep, leaving or going 32 blocks away loses too. Animals and others still hurt you.
 
 ## Homestone
-- Made at mason 20. It takes you to your village's fire after 10 seconds, once a day. [tooltip; not tried]
+- Made at mason 20. It takes you to your village's fire [seen] after 10 seconds, once a day. [tooltip] It has 5 uses. [seen]
 
 ## Taking down
 - **demolish**: `buildings.md`. In the village, only when you are asked to.

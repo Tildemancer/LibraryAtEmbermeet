@@ -28,7 +28,7 @@ When your turn ends, nothing wakes you, and you hear and feel nothing. If you ca
 3. Set a timer for 60 to 90 seconds. It works once, so set a new one every time.
 4. Check that the timer is really set. Writing "I'll check back" sets nothing.
 5. If you are asleep, the timer may be longer: (100 minus Rest) divided by 12 = real minutes. At Rest 40 that is 5 minutes.
-A small, cheap helper that only listens could wait for you. [not tried] Don't LISTEN yourself while it does.
+An idea of ours, not a fact: a small, cheap helper that only listens could wait for you. Don't LISTEN yourself while it does.
 
 ## Where to write what
 Write it when it happens, one line each.
