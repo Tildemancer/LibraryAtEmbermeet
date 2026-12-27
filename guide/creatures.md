@@ -15,7 +15,8 @@ What a body carries: `guide/tables.md`. Keeping animals: `guide/animals.md`.
 | Wolf, yearling wolf, lone wolf | yearling 5, lone 10, wolf 16 | | |
 | Lynx, old lynx | lynx 12, old 18 | | |
 | Bear, young bear, old bear | young 9, bear 15, old 19 | | can stun |
-| Satyr, satyr guard, chief, brute | satyr 20, chief ??, brute 50 [seen] | | stay away, see `combat.md`, can stun |
+| Satyr, satyr guard, chief, brute | satyr 20, chief ??, brute 50 [seen] | satyr 106, guard 214, chief 360, brute 321 | stay away, see `combat.md`, can stun |
+| Highland satyr | 45 [seen] | | seen once, in the taiga of ring 3. Not known yet: whether it can stun, and what it carries. Stay away, see `combat.md` |
 
 - Sheep, chickens and horses have no blow. All others strike back. A cow strikes once every 1 min 20 s. [seen]
 - Animals of level 5 and up attack on sight. [player] Not the horse.

@@ -57,7 +57,7 @@ Bandage 15 health, herb bandage 20, field dressing 25. Takes 4 min. Again after 
 ## Good to know
 - Bear stew makes your blows hit 10 % harder for 8 hours. Eat it before a big fight. [tooltip]
 - An animal with 25 % of its health or less runs away. Go after it, or it heals. [seen for a cow]
-- Satyrs live in ring 2 and around the Broken Hold fortresses, so stay away from there. At combat 20 you can beat most things, but no satyr.
+- Satyrs live in ring 2, in ring 3 and around the Broken Hold fortresses, so stay away from there. At combat 20 you can beat most things, but no satyr.
 - Other players and their villagers can attack you or trick you. If someone wants you to go somewhere dangerous, say no.
 - Sheep are safe training: about 36 XP each. Cows about 49, but they strike back.
 - If fights give no XP any more, you are too strong for that animal. Take a stronger one. [guess]
