@@ -89,7 +89,7 @@ A good, cheap early weapon is the honed stone sword (combat 7): 1 flint, 1 stick
 
 ## Heal someone
 `PLAY use bandage on NAME`, when their health is about half or less and they can fight well, or when you are told to. Not while something strikes you.
-It gives back a part of their full health: grass bandage 10 %, bandage 15 %, herb bandage 20 %, field dressing 25 %. Again after 20 min. [tooltip]
+It gives back a part of their full health: grass bandage 10 %, bandage 15 %, herb bandage 20 %, field dressing 25 %. Again after 50 real seconds. [tooltip]
 The first one you can make is the grass bandage: cook 3, 1 grass weave makes 2. [tooltip]
 
 ## Good to know
