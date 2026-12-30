@@ -5,8 +5,13 @@
 ## Breed
 1. Count the grown and the young animals in `FULL STATUS`.
 2. Feed two grown ones, quickly one after the other: `PLAY use wheat on sheep`, twice. One pair needs 2 wheat, so keep some food back.
-3. LISTEN until the baby comes, and count the babies born now.
-4. An animal that had a baby can be fed again after 2 hours or more. Animals breed more slowly than they used to, and only while there is room. [patch notes] If no baby comes, the pen may be too full: cull, or make it bigger.
+3. Read the reply. [player]
+   - It worked: feed the next two. Go on until the game says there is no room.
+   - "No room": kill one grown animal (see "Cull"), then feed again. Always keep at least 2 grown ones of that kind. If only 2 are left and there is still no room, stop.
+4. Repeat 2 and 3 until every grown animal has been bred. Then stop.
+5. LISTEN until the babies come, and count them.
+
+Animals breed more slowly than they used to, and only while there is room. [patch notes] One that had a baby can be fed again after 2 hours or more.
 
 | Animal | Food |
 |---|---|
@@ -17,16 +22,14 @@
 | Horse | apple, only to make it follow you. Horses have no young. [patch notes] |
 
 ## Cull
-Cull only grown animals, and only once after each round of births.
-- Full herd (20 grown, all bred): kill 10.
-- Smaller herd: kill one grown animal for each baby just born, but only if the grown ones outnumber those babies. With 3 grown and 20 babies, wait until the babies grow up.
+Kill only grown animals, never a young one. When you breed, kill one at a time, and only when the game says "No room". Never go below 2 grown ones of a kind. [player]
 
 If someone asks for a cull these rules don't allow, explain why and move on to another job.
 
 How to do it:
 1. Check that the bag has enough free places: `guide/tables.md`.
 2. Shear first.
-3. Send one attack step for each animal you want to kill. For 4 sheep: `ROUTINE use attack on sheep; use attack on sheep; use attack on sheep; use attack on sheep`. Don't use `repeat`, and don't use `use hunt` in a herd: it may go on to the next animal. [guess]
+3. `PLAY use attack on sheep` kills one. Don't use `use hunt` in a herd: it may go on to the next animal. [guess]
 4. Count again.
 5. Take everything from the bodies now: `guide/jobs.md`, "Example".
 6. Shut the gate, and cook or store the meat today.
