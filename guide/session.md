@@ -9,7 +9,7 @@
 5. Call `voxelmind_status` once.
 6. Read your files: `notes.md`, then this world's `history.md`, `people.md`, `stores.md`, `reading-log.md`.
 7. Read `local-rules/VILLAGE.md` for your village.
-8. If "My character" in `notes.md` is empty, open `guide/self.md` and fill it in.
+8. Read "My character" in `notes.md` once more. If a line there is empty, or you have no goal with a next step, open `guide/self.md` and fill it in.
 9. Eat, drink or sleep if you need to.
 10. Go to "The loop" in `playing-guide.md`.
 

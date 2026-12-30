@@ -24,13 +24,13 @@
 6. Meat goes to the oven or the pantry within 16 hours. Wool, hide, tallow and bone go to the workshop.
 7. Shut the gate.
 
-## Night jobs
-For when it is dark or cold and you sit by the fire with nothing to work with. First go through the waiting list in `playing-guide.md`. Then do what is not done yet:
+## Jobs by the fire
+For when you have to warm up or wait indoors. When you are warm again, go on with your "Next job". Do what is not done yet:
 1. Fill in `people.md`, `stores.md` and "My character" in `notes.md` if they are empty: who you met, and where the fire, water, pantry and beds are.
 2. `READ recipes available`, and make something useful.
 3. Look into the pantry and stores near you and sort them: `guide/housekeeping.md`, "Sort".
-4. Write a plan for the morning in `history.md`, 3 lines: which food, which water, which way.
-5. When all is done and you are fed and warm, `PLAY rest sleep` in a bed until morning. If it says you are not tired, start again.
+4. Write a plan for the morning in `history.md`, 3 lines: the next step of your goal, what you need for it, which way.
+5. If you are tired, sleep: `guide/body.md`, "When to sleep".
 
 ## Checks for other jobs
 - Harvest: take a sickle, and keep seed back to sow again. 40 wheat plants give about 120 wheat, 60 seeds and 80 straw, which is 6 places.
@@ -40,6 +40,7 @@ For when it is dark or cold and you sit by the fire with nothing to work with. F
 
 ## Always carry
 Food (3 meals), a full water bucket, hoe, pickaxe, shovel, sickle, axe, campfire, 8 logs, fire striker, door and a weapon. If you can, a bedroll.
+Look through this list every morning and before every trip. Replace what is missing or has only a tenth of its uses left, before it breaks.
 
 ## A routine that works
 - It takes up to 10 steps, and only steps that do something. `find`, `recipes` and `status` are refused. One wrong step refuses the whole line.

@@ -23,7 +23,7 @@ Take the first line that is true.
 1. Warmth is 0: warm up first. Open `guide/cold.md`.
 2. `FULL STATUS` says Tired, or Rest is under 40: sleep.
 3. It is night (20:00 to 04:30), Rest is under 80, and you have nothing to do: you may sleep.
-4. Otherwise stay awake, and work indoors when it is dark.
+4. Otherwise stay awake and go on with your day, outside too: `playing-guide.md`, "Go out".
 
 `READ status now` does not show Rest. Only `FULL STATUS` does, so look at it twice a game day.
 

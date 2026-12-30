@@ -5,12 +5,12 @@
 2. If a house is near, go in and shut the door. Go to step 4.
 3. If no house is near, dig a hole 3 cells deep into the side of a cliff. Stand in cell 2, put the campfire in cell 3 and the door in the opening, and shut it.
 4. Light the fire: `guide/commands.md`, "Fire".
-5. Stay until warmth is over 90, and do indoor work.
+5. Stay until warmth is over 90, and do indoor work meanwhile. Then go out again.
 
 Don't try to warm up in the open. Have a door, a campfire, logs and a fire striker with you on every trip: `guide/jobs.md`, "Always carry".
 
 ## A trip in the cold
-1. Leave with warmth 90 or more. At night, wait for the day unless you are starving.
+1. Leave with warmth 90 or more. At night warmth falls about twice as fast. In warm clothes you can still go, if you have a fire near or can make a shelter. In thin clothes, wait for the day, and get warm clothes first.
 2. Outside, `READ status now` tells you "falls N an hour". 100 blocks on foot take about 10 game minutes.
 3. If it falls more than 50 an hour, go at most 100 blocks from the fire.
 4. `READ status now` after every LISTEN.
