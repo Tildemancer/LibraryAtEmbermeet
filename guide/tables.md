@@ -31,7 +31,7 @@ Only lists. Find your table, read one line, close the file. Tables: what a body 
 - **20**: all food, raw and cooked; eggs, milk, torches.
 - **100**: seeds, sticks, plank, stone, limestone, earth, sand, shingle, clay lump, grass bundle.
 - **50**: nearly everything else: log, wool, hides, tallow, bone, ore, ingots, leather, thread, wheat, flax, straw, flour, fertilizer, spoiled food, flint, coal, brick.
-- **10**: chests, barrels, pots, beds, campfires, ovens, tables, chairs and other furniture. A sign and a fire striker stack to 50.
+- **10**: chests, barrels, pots, beds, campfires, ovens, tables, chairs and other furniture. A sign and a fire striker stack to 50. [player] The player tested this.
 - **1**: tools, weapons, clothes, buckets, books, notes. One place each.
 - One line in the bag list can fill several places: potato 122 is 7 places.
 - Fresh and turning food, or items by different makers, may not share a stack. [guess]

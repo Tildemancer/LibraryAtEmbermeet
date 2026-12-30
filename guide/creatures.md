@@ -21,6 +21,6 @@ The health in this list was noted before weapons were made stronger and health w
 | Highland satyr | 45 [seen] | | seen once, in the taiga of ring 3. Not known yet: whether it can stun, and what it carries. Stay away, see `combat.md` |
 
 - Sheep, chickens and horses have no blow. All others strike back. A cow strikes once every 1 min 20 s. [seen]
-- In ring 1, wolves, bears and boars only fight back when you hit them. Satyrs still attack everywhere. [patch notes] Further out, animals of level 5 and up attack on sight. [player] Not the horse.
+- In ring 1, wolves, bears and boars only fight back when you hit them. Satyrs still attack. [patch notes] The player knows of no place where animals of level 5 and up attack on sight. [player]
 - The levels are from the player's Card Collection window. If the status shows another level for the animal in front of you, trust the status.
 - When you meet a new kind, add its level and health here, from the status.

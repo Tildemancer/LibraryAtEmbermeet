@@ -4,7 +4,7 @@
 For a thing that is not here, `READ recipes word NAME` or `READ look at NAME`.
 
 ## Weapons, by combat level [tooltip]
-| Combat | Weapon | Kind | Damage | Real seconds a hit | Damage in a second | Uses | Make |
+| Combat | Weapon | Kind | Damage | Real seconds a hit | Damage per second | Uses | Make |
 |---|---|---|---|---|---|---|---|
 | 0 | wooden sword | sword | 3-4 | 2.2 | 1.6 | 40 | carpenter 0 |
 | 0 | club | mace | 3-6 | 2.8 | 1.6 | 40 | carpenter 0 |
@@ -54,8 +54,8 @@ For a thing that is not here, `READ recipes word NAME` or `READ look at NAME`.
 Bows need both hands, reach 16 blocks and use one arrow a shot. Short blades hit most often. Weapons for two hands do the most damage, but leave no hand for a shield.
 
 ## Armour [tooltip]
-The number is the armour of each piece. Add up all you wear, the shield too. More is better.
-Armour helps less against a stronger attacker. An iron breastplate alone makes the hits of a level 54 attacker 16 % smaller, and a wooden shield alone those of a level 5 attacker 11 %. However much you wear, a quarter of each hit gets through.
+The number is the armour of each piece. Add up all you wear, the shield too. More is better. [player]
+Armour helps less against a stronger attacker. [player] An iron breastplate alone makes the hits of a level 54 attacker 16 % smaller, and a wooden shield alone those of a level 5 attacker 11 %. The most that armour can take off a hit is not known.
 | Set | Combat | Head | Chest | Legs | Feet | Hands |
 |---|---|---|---|---|---|---|
 | rawhide | 1-3 | 17 | 33 | 31 | 14 | 17 |

@@ -57,7 +57,7 @@ The town in the middle. Nobody may fight there.
 - The traders stay in their shops. They buy things only by `trade`, each up to a limit a day, and say how much they still take. Barnaby buys junk.
 - Gideon at The Vault changes 100 copper coins into 1 silver coin.
 - Prudence takes away all your combat cards for a price.
-- The Vault itself is for players only. [tooltip]
+- The Vault itself is for players only. [player]
 
 ## Homestone
 - Made at mason 20. It takes you to your village's fire [seen] after 10 seconds, once a day. [tooltip] It has 5 uses. [seen]
