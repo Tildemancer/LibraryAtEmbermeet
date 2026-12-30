@@ -37,7 +37,7 @@ When a reply comes, go down this table and do the first line that fits.
 | # | The reply shows | Your next call |
 |---|---|---|
 | 1 | Something attacks you, and you did not start the fight | `PLAY go home sprint`. Then open `guide/combat.md` |
-| 2 | `said`, `whispered`, `shouted` or `Heard:`, and it is for you, even if it is "10 min ago" | `PLAY say YOUR ANSWER`, or `PLAY shout YOUR ANSWER` if they are more than 24 blocks away |
+| 2 | `said`, `whispered`, `shouted` or `Heard:`, and it is for you, even if it is "10 min ago" | `PLAY say YOUR ANSWER`, or `PLAY shout YOUR ANSWER` if they are more than 12 blocks away |
 | 3 | `failed`, or `your routine stands at step` | see "When something fails" |
 | 4 | Food, water, warmth or health is low | see "Body" |
 | 5 | `your routine of N steps is done` | see "Next job", and start it now |
