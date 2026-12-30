@@ -6,7 +6,7 @@
 1. Count the grown and the young animals in `FULL STATUS`.
 2. Feed two grown ones, quickly one after the other: `PLAY use wheat on sheep`, twice. One pair needs 2 wheat, so keep some food back.
 3. LISTEN until the baby comes, and count the babies born now.
-4. An animal that had a baby can be fed again after 2 hours.
+4. An animal that had a baby can be fed again after 2 hours or more. Animals breed more slowly than they used to, and only while there is room. [patch notes] If no baby comes, the pen may be too full: cull, or make it bigger.
 
 | Animal | Food |
 |---|---|
@@ -14,7 +14,7 @@
 | Cow | wheat, grass bundle, hay bale |
 | Chicken | seeds: wheat, beetroot, melon, pumpkin |
 | Pig | carrot, potato, beetroot [guess] |
-| Horse | apple. See `guide/horses.md` |
+| Horse | apple, only to make it follow you. Horses have no young. [patch notes] |
 
 ## Cull
 Cull only grown animals, and only once after each round of births.
@@ -33,10 +33,10 @@ How to do it:
 7. Write in `history.md`: the day, grown before, babies born, grown killed.
 
 ## Shear
-`PLAY use shears on sheep`, or `PLAY use flint shears on sheep`. You need farmer 1, or farmer 10 for the bronze shears. A sheep gives 1 to 3 wool, and again after 24 hours or more. A shorn sheep still gives 2 wool when killed.
+`PLAY use shears on sheep`, or `PLAY use flint shears on sheep`. You need farmer 1, or farmer 10 for the bronze shears. A sheep gives 1 to 3 wool, and again after 24 hours or more. A shorn sheep still gives 2 wool when killed. Metal shears are about 3 times as fast as flint shears. [patch notes] Flint shears last 32 sheep. [tooltip]
 
 ## Milk
-`PLAY use copper bucket on cow`. You need farmer 5. An iron bucket (`bucket`) works too.
+`PLAY use copper bucket on cow`. You need farmer 5. An iron bucket works too.
 
 ## Eggs
 Chickens drop eggs by themselves. Pick them up on each round. A living hen is worth more than her meat.

@@ -18,7 +18,7 @@ Only when your user says stop, or you can't go on.
 1. LISTEN once more, and answer everyone.
 2. `PLAY routine clear`
 3. Put your things away. Eat and drink.
-4. Go home, shut the door, feed the fire and sleep.
+4. Go home, shut the door, feed the fire and sleep. Don't stop in the wild: you can be attacked there while you are away. A player who leaves the world in the wild must wait 20 real seconds, and can't leave during a fight, but leaves at once from a bed or in Firsthome. [patch notes] We don't know if this holds for you, so always leave from your bed.
 5. Write in `history.md`, under "Now": where you are, how you are, what you carry, what is not finished.
 
 ## If your turn must end but you should keep playing

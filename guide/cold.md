@@ -24,7 +24,7 @@ Turn back in time when food or water is low, too. See "How long you last" in `gu
 - Campfire: +24 beside it, 2 less for each block away. A closed room adds 6 to 16 by its walls: `guide/buildings.md`. Wet: -6.
 - Clothes, each piece: felt +4, wool +3 to 4, linen +2 to 3.
 - 1 log burns 4 hours, 1 beam 1 h 20 min, 1 plank 1 hour, 1 stick 15 minutes.
-- At warmth 0 nothing heals and energy does not come back. Without good clothes, winter outside takes 35 to 60 an hour by day and 80 to 100 at night. [seen]
+- At warmth 0 nothing heals. Without good clothes, winter outside takes 35 to 60 an hour by day and 80 to 100 at night. [seen] Cold has become milder since, and ring 1 warmer, so it may take less now. [patch notes] Trust what `status now` says.
 - At warmth 0 the cold also uses up food, by a third of the warmth you lose in an hour. Health holds, unless it feels like -5 degrees or colder, or your food is 0 too. Then health falls 36 an hour, and you are dead in under 3 hours. [tooltip]
 
 ## Storms

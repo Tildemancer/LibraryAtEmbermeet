@@ -61,5 +61,6 @@ A house built from a plan can hold one bed, no more.
 - For another block, `READ look at NAME` tells how warm the wall is and how long a roof piece lasts.
 - **Ovens, bellows, forge and kiln work only while they burn**: store fuel in them and light them, like a campfire.
 - Campfire and wood: `guide/cold.md`.
-- Walking is faster on earth (12 %), path (20), gravel road (35), paved road (50). [tooltip]
+- Walking is faster on earth (2 %), path (3), gravel road (5), paved road (10). [tooltip]
+- A building that lacks material says what is missing. [patch notes]
 - `demolish`: only for what you began, or when your village asks you.

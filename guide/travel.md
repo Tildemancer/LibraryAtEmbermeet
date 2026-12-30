@@ -12,6 +12,7 @@ Way home, alone, with a homestone: `guide/village-actions.md`.
 2. Eat and drink. Your Rest should be 70 or more.
 3. If you can't be in a closed room or hole before dark, go tomorrow or plan a shelter (`guide/cold.md`). In winter you need one whenever you stop.
 4. Set the attack reflex: `guide/commands.md`.
+5. In the wild, people may attack you too. Know where you are safe: `guide/combat.md`, "People".
 
 ## The walk
 1. `READ map`. If you are at 40, 60 and want 40, 960, that is south 900.

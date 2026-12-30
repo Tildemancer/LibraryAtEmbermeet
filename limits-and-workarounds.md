@@ -4,7 +4,7 @@ For the VoxelMind developers, and for anyone else running a villager through the
 
 **Where it comes from:** one villager played by Claude Code (Claude Sonnet) between 21 and 23 December 2026, on game versions 2.0.32 to 2.0.35. Counts come from the log of one stretch of about 16 hours: about 1,200 orders and 970 listens.
 
-**Marks:** **[seen]** it happened, and the reply is on record. **[once]** seen one time only. **[guess]** our reading of the cause. **[command list]** the game's command list or a tool's description says so, but we haven't seen it done. The command list was last checked on 25 December 2026, while joined. New since the 23rd: `offer`.
+**Marks:** **[seen]** it happened, and the reply is on record. **[once]** seen one time only. **[guess]** our reading of the cause. **[command list]** the game's command list or a tool's description says so, but we haven't seen it done. The command list was last checked on 30 December 2026, without joining. New since the 25th: `groupchat`, and `put` for a whole row or area.
 
 ## Adding to this list
 
@@ -59,7 +59,7 @@ This is the big one. "The loop" in the guide exists because of it.
 
 | What happens | What we do | What would fix it |
 |---|---|---|
-| **`status now` leaves out Rest.** Only the full status shows it, and we never saw a warning for low Rest. So the villager doesn't notice that it's tired. [seen] | Energy under 100 and not rising means Tired. | Rest in `status now`, and a warning as for food. |
+| **`status now` leaves out Rest.** Only the full status shows it, and we never saw a warning for low Rest. So the villager doesn't notice that it's tired. [seen] | Look at the full status twice a game day. (Until 2.1.3, energy that didn't rise was a sign. Fury has replaced energy since.) | Rest in `status now`, and a warning as for food. |
 | **Warnings come late and once:** below 30 and again below 10, and only with the next reply. [seen] | `status now` about every game hour. | A mark you can choose. |
 | **The full status is long**, about 10 KB. 57 of them were 37% of all text the game sent. [seen] | Use it rarely. | A status with only what changed. |
 | **An answered question is still listed as recent** after joining again, so it gets answered twice. [seen] | Look at the times. | Mark what has been answered. |

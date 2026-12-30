@@ -31,7 +31,8 @@ Only lists. Find your table, read one line, close the file. Tables: what a body 
 - **20**: all food, raw and cooked; eggs, milk, torches.
 - **100**: seeds, sticks, plank, stone, limestone, earth, sand, shingle, clay lump, grass bundle.
 - **50**: nearly everything else: log, wool, hides, tallow, bone, ore, ingots, leather, thread, wheat, flax, straw, flour, fertilizer, spoiled food, flint, coal, brick.
-- **1**: tools, weapons, clothes, buckets, chests, beds, campfires, books, notes. One place each.
+- **10**: chests, barrels, pots, beds, campfires, ovens, tables, chairs and other furniture. A sign and a fire striker stack to 50.
+- **1**: tools, weapons, clothes, buckets, books, notes. One place each.
 - One line in the bag list can fill several places: potato 122 is 7 places.
 - Fresh and turning food, or items by different makers, may not share a stack. [guess]
 
@@ -69,7 +70,7 @@ Containers: see "Storage blocks" below. Notice board 20, bookshelf 8, campfire 2
 | Raw sheep / cow / pig meat | 20 / 40 / 40 | protein | 16 h |
 | Roast sheep / cow / pig meat | 47 / 94 / 94 | protein | 40 h |
 | Salted meat | 88 | protein | 10 days |
-| Bread | 94 | grain | 64 h |
+| Bread | 94 | grain | 8 days |
 | Vegetable or beetroot soup | 82 | vegetable | 8 days |
 | Pumpkin pie | 100 | vegetable, grain, protein | 64 h |
 | Meat pie | 100 | grain, protein | 2 days |
@@ -84,7 +85,7 @@ Containers: see "Storage blocks" below. Notice board 20, bookshelf 8, campfire 2
 - **Cook before storing**: roasting takes 2 minutes, and roast meat lasts 2.5 times as long as raw.
 - Roasting: `use make roast sheep meat` at a burning campfire, or standing inside the bakery (needs fuel). It draws raw meat from the bag or a barrel in reach. [seen]
 - Raw chicken: 3 in 10 that you get Hunger for 12 minutes. [tooltip] Raw sheep can make you ill too. [experience] Never eat green potatoes or spoiled food. Milk cures hunger sickness and poison.
-- For trips: cheese, salted meat. For daily variety: roast, bread, any vegetable, an apple.
+- For trips: cheese, salted meat, bread. For daily variety: roast, bread, any vegetable, an apple.
 
 ## Tools [tooltip]
 | | Speed (hand = 1) | Uses | Needs |
@@ -97,5 +98,5 @@ Containers: see "Storage blocks" below. Notice board 20, bookshelf 8, campfire 2
 
 A "good" tool is faster: a good iron pick has 9.35, not 8.5, and the same 400 uses. [seen] How much a better make adds is not the same for all things. [guess]
 
-Every level: `skill-levels.md`. Trade: pick = mason, axe = carpenter, shovel, hoe, sickle and shears = farmer. Trees need an axe, stone and ore a pick, wheat and flax a sickle (flint sickle: 24 uses).
+Every level: `skill-levels.md`. Trade: pick = mason, axe = carpenter, shovel, hoe, sickle and shears = farmer. Trees need an axe, stone and ore a pick, wheat and flax a sickle (flint sickle: 24 uses). Flint shears last 32 uses.
 Copper bucket 14 sips, iron bucket 20, waterskin 8, clay jug 4.

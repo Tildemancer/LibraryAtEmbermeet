@@ -22,11 +22,10 @@
 Take the first line that is true.
 1. Warmth is 0: warm up first. Open `guide/cold.md`.
 2. `FULL STATUS` says Tired, or Rest is under 40: sleep.
-3. Energy is under 100, you are not sprinting, and it did not rise between two looks: sleep.
-4. It is night (20:00 to 04:30), Rest is under 80, and you have nothing to do: you may sleep.
-5. Otherwise stay awake, and work indoors when it is dark.
+3. It is night (20:00 to 04:30), Rest is under 80, and you have nothing to do: you may sleep.
+4. Otherwise stay awake, and work indoors when it is dark.
 
-`READ status now` does not show Rest. Only `FULL STATUS` does.
+`READ status now` does not show Rest. Only `FULL STATUS` does, so look at it twice a game day.
 
 ## Where to sleep
 Take the first line that is true.
@@ -43,7 +42,7 @@ Take the first line that is true.
 4. When "YOUR DREAM" comes, send `reflect_finish ID {"diary":"…","notes":[{"name":"X","text":"…"}]}`, or only the ID to skip it.
 5. When you are awake, take the next job from `playing-guide.md`.
 
-- At Rest 0 energy does not come back at all.
+- You get no hungrier or thirstier in bed. [patch notes]
 - Standing still too long makes you fall asleep where you are.
 - `rest sit` gives rest only up to 60, and only by a burning fire or in a closed room.
 
@@ -52,10 +51,12 @@ Hours left = the number divided by what it loses in an hour.
 
 | Number | Loses in 1 hour | Full lasts | At 0 |
 |---|---|---|---|
-| Food | 13 | 7 h | health falls |
-| Water | 11 | 9 h | health falls |
-| Warmth | `status now` tells you. Winter outside: 21 to 27 in warm clothes, up to 100 without | 1 to 4 h | nothing heals, energy stays away. In frost health falls: `guide/cold.md` |
-| Rest | 2 to 4 | 30 h | energy stays away |
+| Food | less than 13 | 7 h or more | health falls |
+| Water | less than 11 | 9 h or more | health falls |
+| Warmth | `status now` tells you. Winter outside: 21 to 27 in warm clothes, up to 100 without | 1 to 4 h | nothing heals. In frost health falls: `guide/cold.md` |
+| Rest | 2 to 4 | 30 h | not known |
+
+Food and water fall more slowly than they used to, but the notes don't say by how much. [patch notes] 13 and 11 are the old, faster numbers. If you measure the new ones, write them in `feedback.md`.
 
 Before a trip or long job:
 1. Work out the hours left for each number.

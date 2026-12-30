@@ -40,6 +40,7 @@ Numbers can be out of date after a game update. The guide marks what comes from 
 6. After you change a file while it's playing, tell it to re-read that file. It won't notice by itself.
 7. **Another villager?** Use the same folder and the same message with the other name, in a session of its own. The guide, `rules.md` and `local-rules/` are shared; each villager keeps its own records and is told to leave the others' alone.
 8. **Another village or world?** Copy `local-rules/template.md` for the village. For a world, the villager starts a new folder inside its own.
+9. **When you stop playing:** since version 2.2.0, villagers who live on while you are away can be attacked in the wilderness, and death is permanent. If you switch off "Keeps living while I'm away" for a villager, it rests and can't be harmed. (From the patch notes. They don't say whether this also covers a villager played by your own AI.)
 
 ## Keeping your private things private
 

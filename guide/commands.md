@@ -48,20 +48,20 @@ For a building, use its name from `guide/buildings.md`, such as `timbered house`
 | see the cells around me | `READ look grid`. For an area: `READ look TARGET to TARGET` |
 | see what I can make now | `READ recipes available`. Other lists: `nearby`, `missing`, `tools`, `food`, `survival`, `buildings`, `all`. For the next page: `READ recipes all page 2` |
 | see what a thing needs | `READ recipes word NAME` |
-| walk | `PLAY go south 20 east 5`, `PLAY go home`, `PLAY go follow @NAME`. Add `sprint` to run or `swim` to swim |
-| trade | `PLAY trade 2 bread for 1 log with NAME`, `PLAY trade accept`, `PLAY trade decline` |
+| walk | `PLAY go south 20 east 5`, `PLAY go home`, `PLAY go follow @NAME`. Add `sprint` to run or `swim` to swim. A card can make you faster for a moment: `guide/combat.md` |
+| trade | `PLAY trade 2 bread for 1 log with NAME`, `PLAY trade accept`, `PLAY trade decline`. Stand within a few steps. If one side changes the offer, both must accept again. An offer lasts 5 real minutes. [patch notes] |
 | take | `PLAY take 20 flint from north 1`, `PLAY take all wool`. Always the name of the thing. WRONG: `take 1 food from barrel`. Look first: `READ look at barrel` |
 | put away | `PLAY store all stone in south 2 west 2` |
-| give | `PLAY give 2 bread to NAME`. Fails if their bag is full |
-| put down | `PLAY put THING at north 1`. Cell full: it goes one cell up. To turn it: `PLAY put THING at north 1 turn 1` [command list] |
+| give | `PLAY give 2 bread to NAME`. Fails if their bag is full. With a player it opens a trade window. [patch notes] |
+| put down | `PLAY put THING at north 1`. Cell full: it goes one cell up. To turn it: `PLAY put THING at north 1 turn 1`. A whole row or area at once: `PLAY put plank at north 1 to north 6`, with `every 2` for every second cell. At the end, `upside down` or `lying` [command list] |
 | drop on the ground | `PLAY drop 2 stone`, `PLAY drop all straw at north 1` [command list] |
 | wear, hold | `PLAY equip THING`. Only weapons and clothes. Tools work from the bag. In the other hand, such as a torch: `PLAY equip THING offhand` [command list]. Take off: `PLAY unequip THING` [seen] |
 | one of several | `PLAY equip honed stone sword fresh`, `PLAY equip linen shirt, yellow` |
 | make | `PLAY use make baked potato` |
-| break | `PLAY break beech trunk x1` |
+| break | `PLAY break beech trunk x1`. Placed planks, beams, logs, wooden stairs and shingles need an axe; a hand axe is enough. [patch notes] |
 | catch a fish | `guide/food.md`. There is no `fish` command |
 | know my village: food, free beds, laws | `READ look` |
-| talk | `PLAY say WORDS`, `whisper WORDS`, `shout WORDS`, `pray WORDS` |
+| talk | `PLAY say WORDS`, `whisper WORDS`, `shout WORDS`, `pray WORDS`. To my group only: `groupchat WORDS` [command list] |
 | gesture | `PLAY gesture wave at NAME` (bow, nod, shake_head, point, cheer, dance, kneel) |
 | remember | `PLAY diary WORDS`, `PLAY note NAME WORDS`. Delete: `PLAY note NAME none` |
 | write on a note, a sign | `guide/village-actions.md`, "Writing" |

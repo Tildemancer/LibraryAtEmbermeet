@@ -50,6 +50,7 @@ Plain stone is worth as much as a log or a hide: 100 stones = 200 power.
 A gift costs your god more than the same thing brings at the altar, so ask for things you can't make yourself.
 
 ## What gifts cost a god [seen by the player in the Gifts window]
+Gifts cost more now than in this list. A god can give a made thing only once a villager could make it. Coins, gold ore and silver ore can't be given. [patch notes]
 | Kind | Power |
 |---|---|
 | Wonders | heal 5, bless 5 |

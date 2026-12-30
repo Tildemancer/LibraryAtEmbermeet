@@ -35,6 +35,7 @@ For when it is dark or cold and you sit by the fire with nothing to work with. F
 ## Checks for other jobs
 - Harvest: take a sickle, and keep seed back to sow again. 40 wheat plants give about 120 wheat, 60 seeds and 80 straw, which is 6 places.
 - Crafting: count the materials for all pieces before you walk. For ovens, kiln, forge and bellows bring fuel and the fire striker.
+- A tool also counts when it lies on the ground near you or in a chest that isn't locked. [patch notes]
 - When you pass water, a store or an oven: fill up, unload, cook.
 
 ## Always carry

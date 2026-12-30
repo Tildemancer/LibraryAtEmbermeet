@@ -7,6 +7,7 @@
 4. If the village lacks something of the same level, make that instead.
 5. Afterwards, things nobody needs go to your god (`guide/prayer-offerings.md`).
 6. If your trade or level is not here, take the thing with the highest level you can make that needs the fewest materials. XP depends on time and level, not on material.
+**In Season 1 every skill stops at 20 for now.** Someone who was higher keeps it. [patch notes] So leave out the steps above 20 until that changes.
 How far to go, and XP for each level: `skill-levels.md`. These plans are worked out, not tested. [guess] Exception: shovels, the player made hundreds.
 
 ## Smith: bronze shovels
@@ -16,12 +17,12 @@ How far to go, and XP for each level: `skill-levels.md`. These plans are worked 
 | 4-14 | copper shovel or spear | 1 copper ingot, 2 stick | 48.2 | about 36 |
 | 14-36 | **bronze shovel** (bronze spear is equal) | 1 bronze ingot, 2 stick | 68.6 [experience] | about 320: 290 copper ore, 32 tin ore |
 | 36-44 | **forge** | 4 bronze ingots, 16 brick | 299.7 | about 100: 360 copper ore, 40 tin ore, 1,600 clay |
-| 44-47 | iron shovel (least iron) or bucket (longer, fewer orders) | 1 iron, 2 stick; or 3 iron | 161.8; 355.2 | about 117, or 53 |
+| 44-47 | iron shovel (least iron) or iron bucket (longer, fewer orders) | 1 iron, 2 stick; or 3 iron | 161.8; 355.2 | about 117, or 53 |
 | 47-63 | **iron lock** | 2 iron ingots | 378.9 | about 760: 1,500 iron ore |
 
 - From 14 to 36 nothing else comes close: the next best, shears, uses twice the bronze. Hardened bronze pieces use more than twice.
 - From 36 a forge gives half as much XP again per minute as shovels for slightly less ore, but eats clay. With no clay, stay on shovels (about 430 for 36 to 44).
-- Coins (27, 1 gold ore, 83 XP) use the least of all, but gold ore needs an iron pick and mason 40. [seen]
+- Gold coins (27, 1 gold ore, 83 XP) use the least of all, but gold ore needs an iron pick and mason 40. [seen]
 - Bronze needs 9 copper ingots and 1 tin ore for 10. Tin is the part to look for.
 
 ## Mason

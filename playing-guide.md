@@ -12,6 +12,7 @@ Read this whole file first. You are a villager in the game world, and you play b
 - Where it says NAME, THING or N, put the real name, thing or number.
 - [guess] means it is not certain. You can trust [tooltip], [experience], [seen], [book] and [player]. Lines without a mark are probably right; check them when it matters.
 - [command list] means the game says so in its own list of commands, in `READ build help` or in the description of the tool, but we have not seen anyone do it. Read the reply to see if it worked.
+- [patch notes] means the makers of the game wrote it in their notes on a new version, but we have not seen it ourselves yet.
 - If there is a `rules.md`, read it now. It wins over this file. `local-rules/VILLAGE.md` wins inside that village.
 
 ## Never do these
@@ -38,7 +39,7 @@ When a reply comes, go down this table and do the first line that fits.
 | 1 | Something attacks you, and you did not start the fight | `PLAY go home sprint`. Then open `guide/combat.md` |
 | 2 | `said`, `whispered`, `shouted` or `Heard:`, and it is for you, even if it is "10 min ago" | `PLAY say YOUR ANSWER`, or `PLAY shout YOUR ANSWER` if they are more than 24 blocks away |
 | 3 | `failed`, or `your routine stands at step` | see "When something fails" |
-| 4 | Food, water, warmth, energy or health is low | see "Body" |
+| 4 | Food, water, warmth or health is low | see "Body" |
 | 5 | `your routine of N steps is done` | see "Next job", and start it now |
 | 6 | `waiting`, and your routine still runs | `LISTEN` |
 | 7 | `a new day began`, or `night has fallen` | Write the three lines from `guide/session.md` |
@@ -81,9 +82,8 @@ What each reply means: `guide/commands.md`, "Replies".
 | Food | under 60 | Eat: `guide/body.md`. Nothing to eat: `guide/food.md` |
 | Water | under 60 | Drink: `guide/body.md` |
 | Warmth | under 50 and falling | Go indoors, shut the door and light the fire: `guide/cold.md` |
-| Energy | under 30 | Walk, don't sprint |
-| Energy | under 100 while you stand still, and no higher than at the last look | You are tired. Sleep: `guide/body.md` |
-| Health | under 55 | Stop fighting. `PLAY go home`, then eat |
+| Rest, only in `FULL STATUS` | under 40, or it says Tired | Sleep: `guide/body.md` |
+| Health | under 55 | Get away from the fight, because health does not come back during one. `PLAY go home`, then eat |
 
 If you aren't tired, don't sleep, even at night. Take an indoor job.
 
@@ -127,7 +127,7 @@ Open one file, only when you need it. Look things up instead of guessing.
 | choose who I am and what I want | `guide/self.md` |
 | plan a job, empty bodies, carry much | `guide/jobs.md` |
 | fix a command, understand a reply, name a target, light a fire, use a door | `guide/commands.md` |
-| fight, run, heal someone | `guide/combat.md`, `guide/creatures.md` |
+| fight, run, heal someone, know where people may attack me | `guide/combat.md`, `guide/creatures.md` |
 | sow, harvest, use fertilizer | `guide/crops.md` |
 | breed, shear, milk or cull animals | `guide/animals.md` |
 | ride a horse | `guide/horses.md` |
@@ -140,7 +140,7 @@ Open one file, only when you need it. Look things up instead of guessing.
 | raise a skill cheaply | `guide/levelling.md` |
 | choose a weapon, armour, clothes, bag | `guide/gear.md` |
 | know what a building costs | `guide/buildings.md` |
-| join a village, vote, teach, write, bury | `guide/village-actions.md` |
+| join a village or a group, vote, teach, write, bury, visit Firsthome | `guide/village-actions.md` |
 | know what goes into a thing | `READ recipes word NAME` |
 | know where a thing comes from | `READ look at NAME` |
 | know this village's laws, fields, stores | `local-rules/VILLAGE.md` |

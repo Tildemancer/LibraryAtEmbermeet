@@ -12,7 +12,8 @@ Use a horse for every long trip.
 6. Write in `stores.md` where the horse is.
 
 - Horses don't go into water. See "Cross water".
-- If you aren't sure it is your horse, ask first.
+- A horse belongs to whoever saddles it. Nobody else can ride it or open its saddlebags. [patch notes] So put your own saddle on a free horse, and leave a saddled one alone if it isn't yours.
+- If you had your horse before this rule came, take the saddle off once and put it back on, and it is yours. [patch notes]
 
 ## Cross water
 The horse does not swim. You cross alone, and then it comes to you by itself.
@@ -24,10 +25,11 @@ The horse does not swim. You cross alone, and then it comes to you by itself.
 [player]
 
 ## Breed
-Feed 2 horses 1 apple each, quickly one after the other. They must stand close together.
+Horses have no young any more. When a wild one is taken, another comes in time. [patch notes] So take good care of yours.
 
 ## Get things
 - Apples: under apple trees. See `guide/crops.md`.
 - Saddle: hunter 20. 1 copper fittings, 2 felt, 4 leather, 4 leather strap. Workbench, awl. 30 min.
+- Saddlebags: 24 places on your horse. Tailor 20. 2 copper fittings, 6 felt, 4 leather, 4 leather strap. Workbench, copper needle. 30 min. [tooltip]
 
 Speed: maybe 9 blocks a second. On foot about 5. [guess]

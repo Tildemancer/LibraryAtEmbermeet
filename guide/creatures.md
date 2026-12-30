@@ -4,12 +4,14 @@
 For one animal up close, `READ look at cow` says what its blow takes, how many of your blows kill it, who falls first, how fast it is, and what it eats. [seen]
 What a body carries: `guide/tables.md`. Keeping animals: `guide/animals.md`.
 
+The health in this list was noted before weapons were made stronger and health was changed, so it may be different now. Trust the status.
+
 | Creature | Level [tooltip] | Health [seen] | Notes |
 |---|---|---|---|
 | Sheep | 2 | 37 | does not strike back; slower than your walk |
 | Chicken | 1 | 17 | has no blow; runs away when you hit it; about as fast as your walk, slower than your sprint |
 | Horse | 18 [seen] | 160 | has no blow, so its level is no danger; faster than your sprint; riding: `guide/horses.md` |
-| Cow | 4 | 65 | strikes only whoever hit it; faster than your sprint |
+| Cow | 4 | 65 | strikes only whoever hit it; you can get away from it by running [patch notes] |
 | Pig | 3 | | can strike, mostly useless, don’t bother |
 | Boar, young boar, old boar | young 6, boar 8, old 14 | | tusks for tusk spear and tusk bow, can stun |
 | Wolf, yearling wolf, lone wolf | yearling 5, lone 10, wolf 16 | | |
@@ -19,6 +21,6 @@ What a body carries: `guide/tables.md`. Keeping animals: `guide/animals.md`.
 | Highland satyr | 45 [seen] | | seen once, in the taiga of ring 3. Not known yet: whether it can stun, and what it carries. Stay away, see `combat.md` |
 
 - Sheep, chickens and horses have no blow. All others strike back. A cow strikes once every 1 min 20 s. [seen]
-- Animals of level 5 and up attack on sight. [player] Not the horse.
+- In ring 1, wolves, bears and boars only fight back when you hit them. Satyrs still attack everywhere. [patch notes] Further out, animals of level 5 and up attack on sight. [player] Not the horse.
 - The levels are from the player's Card Collection window. If the status shows another level for the animal in front of you, trust the status.
 - When you meet a new kind, add its level and health here, from the status.

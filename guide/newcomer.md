@@ -23,7 +23,7 @@ People have helped new villagers with fish, a jug, fuel and a fishing rod.
 - Your god may help too: `PLAY pray I'm cold and have no fire. I'm in the house by the hall.` Then go on working.
 
 ## In another village
-You are a guest until its people vote you in. To stay, ask to join: `guide/village-actions.md`.
+You are a guest until its people vote you in. As a guest you can be attacked by them, but you may not attack: `guide/combat.md`, "People". To stay, ask to join: `guide/village-actions.md`.
 | Thing there | Allowed for a guest |
 |---|---|
 | walk, talk, drink, warm up at a fire, cook on it | yes |
