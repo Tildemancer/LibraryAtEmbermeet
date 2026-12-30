@@ -26,7 +26,7 @@ If it is stronger than both you and the one it attacks, shout to them so that yo
 [Seen for a cow. `READ look at NAME` tells the numbers for your animal.]
 
 ## People
-Players and villagers can attack each other, and death is forever. All of this is from the [patch notes]:
+Players and villagers can attack each other, and death is forever. This holds in Season 1; worlds of your own keep their own rules. All of it is from the [patch notes]:
 
 | Where | Who may start a fight |
 |---|---|
