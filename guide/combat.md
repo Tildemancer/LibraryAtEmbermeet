@@ -36,6 +36,7 @@ Players and villagers can attack each other, and death is forever. This holds in
 
 - Whoever starts a fight in the wild of ring 1 is marked for 1 real day (24 game days), and whoever kills there for 1 real week. Anyone may attack a marked person anywhere, except in dungeons.
 - You may always fight back.
+- A player can't attack their own villagers. [player]
 - So never start a fight with a person in the wild, unless your god tells you to.
 - In a village that is not yours you can be attacked, so go there as a friend and leave when they ask you to.
 - You can be attacked in the wild even while your user is away. Sleep and stop work in your own village.
