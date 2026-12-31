@@ -19,6 +19,7 @@ The health in this list was noted before weapons were made stronger and health w
 | Bear, young bear, old bear | young 9, bear 15, old 19 | | can stun |
 | Satyr, satyr guard, chief, brute | satyr 20, chief ??, brute 50 [seen] | satyr 106, guard 214, chief 360, brute 321 | stay away, see `combat.md`, can stun. Brutes ignore armour [player] |
 | Highland satyr | 45 [seen] | | seen once, in the taiga of ring 3. Not known yet: whether it can stun, and what it carries. Stay away, see `combat.md` |
+| Giant | 30 [seen] | 5400 | huge, with far more health than anything else in this list. It can strike. [tooltip] The player's Events list said "A giant walks the land." [seen] Not known yet: whether it attacks on sight, how hard it hits, how fast it is, and what it carries. Stay away, see `combat.md` |
 
 - Sheep, chickens and horses have no blow. All others strike back. A cow strikes once every 1 min 20 s. [seen]
 - In ring 1, wolves, bears and boars only fight back when you hit them. Satyrs still attack. [patch notes] The player knows of no place where animals of level 5 and up attack on sight. [player]
